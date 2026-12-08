@@ -1,0 +1,81 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "1",
+      "ram": "1",
+      "disk": "30",
+      "ssh": "restricted",
+      "id": "mxe5cib1pnmrqc",
+      "web": false,
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "app-soporte",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxe5m4rrcerggv",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Lusia Roman",
+      "email": "LusIRom@gmail.com",
+      "license": "Business Basic",
+      "id": "mxe5r812s8ij82",
+      "mfa": true
+    }
+  ],
+  "answers": {
+    "0": "Cliente",
+    "1": "Proveedor",
+    "2": "Cliente",
+    "3": "Proveedor",
+    "4": "Cliente",
+    "5": "Proveedor"
+  },
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 16:49:12",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 16:48:45",
+      "msg": "app-https · app-soporte"
+    },
+    {
+      "time": "7/12/2026, 16:48:30",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 16:48:24",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 16:47:27",
+      "msg": "user-mfa · Lusia Roman"
+    },
+    {
+      "time": "7/12/2026, 16:47:01",
+      "msg": "Usuario creado: Lusia Roman"
+    },
+    {
+      "time": "7/12/2026, 16:43:04",
+      "msg": "Despliegue simulado: app-soporte"
+    },
+    {
+      "time": "7/12/2026, 16:35:35",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
